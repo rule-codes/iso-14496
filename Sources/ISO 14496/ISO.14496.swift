@@ -1,5 +1,5 @@
 public import ISO
 
 extension ISO {
-    @frozen public enum `14496` {}
+    public enum `14496` {}
 }
